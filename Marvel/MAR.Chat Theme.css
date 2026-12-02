@@ -1,13 +1,12 @@
 :root {
   --color-page: #101820;
-  --color-focus: #D74752;
   --color-surface: #1B2C3B;
   --color-raised: #293E54;
   --color-line: #536980;
   --color-ink: #FFF6F3;
   --color-muted: #C6D2DE;
-  --color-accent: #D74752;
-  --color-accent-ink: #FFFFFF;
+  --color-accent: #F3A0A8;
+  --color-accent-ink: #101820;
   --color-accent-soft: #493039;
   --color-mint: #8FBAD6;
   --color-warn: #DE7379;
@@ -23,7 +22,6 @@
 }
 [data-theme="light"] {
   --color-page: #F9F1EF;
-  --color-focus: #B32C3A;
   --color-surface: #FFFFFF;
   --color-raised: #EEF0F2;
   --color-line: #CCD3DB;

@@ -13,4 +13,4 @@ This repository contains one shared CSS theme per deployed franchise. Story and 
 
 All themes provide dark and light palettes and work without a wallpaper image. No third-party background image binaries are packaged here; source-only image candidates and credits are maintained in the master catalogue's `Project Manifest.json` until redistribution rights are established.
 
-Chat theme CSS is separate from Character Card V2 imports and Lorebooks. Use the bot-specific Studio setup packs for each franchise's manually entered Look values and theme references.
+Chat theme CSS is separate from Character Card V2 imports and Lorebook JSON. Use the bot-specific Studio setup packs for each franchise's manually entered Look values and theme references.
