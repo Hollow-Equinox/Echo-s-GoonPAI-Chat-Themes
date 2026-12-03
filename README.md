@@ -9,8 +9,6 @@ This repository contains one shared CSS theme per deployed franchise. Story and 
 - Jujutsu Kaisen — `Jujutsu Kaisen/JJK.Chat Theme.css`
 - My Hero Academia — `My Hero Academia/MHA.Chat Theme.css`
 - Where Winds Meet — `Where Winds Meet/WWM.Chat Theme.css`
-- Marvel — `Marvel/MAR.Chat Theme.css`
-- Dragon Ball — `Dragon Ball/DB.Chat Theme.css`
 
 All themes provide dark and light palettes and work without a wallpaper image. No third-party background image binaries are packaged here; source-only image candidates and credits are maintained in the master catalogue's `Project Manifest.json` until redistribution rights are established.
 
